@@ -1,6 +1,20 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>FolderGenie</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sun, 06 Dec 2026 17:12:49 +0800</pubDate>
+            <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/chunkithwang/foldergenie-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- **首个正式版发布**：文件流向画布、实时监控、智能分类规则、批量预览整理与一键撤销完整上线
+- **应用内自动更新**：支持启动与后台定期检查更新，主界面顶部轻提醒、工具栏快捷入口与设置页实时状态同步
+- **一键重启更新**：开启后台自动下载后，新版本就绪即可点击直接重启完成安装，并支持正式版 / 测试版通道切换
+]]></description>
+            <enclosure url="https://github.com/chunkithwang/foldergenie-releases/releases/download/v1.0/FolderGenie-1.0.zip" length="7645881" type="application/octet-stream" sparkle:edSignature="LGMIJeEp/6L6qYK5cjl9Zjz26mya4HM0OppPUNoOD1lS8M2aonwF/RwfIxY5lsZHEE+RE0wdc22JavUcF2HPBw=="/>
+        </item>
     </channel>
 </rss>
