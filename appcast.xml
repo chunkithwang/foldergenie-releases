@@ -3,6 +3,26 @@
     <channel>
         <title>FlowFolder</title>
         <item>
+            <title>1.1-beta.3</title>
+            <pubDate>Mon, 07 Dec 2026 11:28:54 +0800</pubDate>
+            <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/chunkithwang/foldergenie-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### 界面与视觉更新
+- **更新应用图标**：启用全新 FlowFolder 矢量图标。
+- **恢复悬浮配置侧栏画布布局**：主窗口回退为原三列流向画布、右侧悬浮玻璃配置栏（含分类占比图例）与右下角收件箱面板。
+
+### 保留的可靠性与体验升级
+- **重启/更新自动恢复监控 & 开机自启**：退出或自动更新重启后自动恢复上次监控状态；「设置 › 通用」保留「登录时启动 FlowFolder」开关并在回前台时自动刷新授权状态。
+- **日志与 FSEvents 指针安全**：全量切换为 `os.Logger` 日志输出，修复 `FileSystemWatcher` 回调生命周期与清理流程。
+- **独立「总是弹出新文件卡片」开关与 ~100x 检测提速**：保留所有设置窗口优化、总是弹卡开关与低延迟文件监控体验。
+]]></description>
+            <enclosure url="https://github.com/chunkithwang/foldergenie-releases/releases/download/v1.1-beta.3/FlowFolder-1.1-beta.3.zip" length="5195002" type="application/octet-stream" sparkle:edSignature="PqjjMi0FhQIqRbxDM/BZVqtMcSOPbISRGW2iJiFnASLjIFVQfW+qbobFMN9JPx/JLGZWNAx8IppUuipciH1VDA=="/>
+        </item>
+        <item>
             <title>1.1-beta.2</title>
             <pubDate>Mon, 07 Dec 2026 11:06:40 +0800</pubDate>
             <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
