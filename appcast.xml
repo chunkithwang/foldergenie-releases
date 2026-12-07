@@ -1,7 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>FolderGenie</title>
+        <title>FlowFolder</title>
+        <item>
+            <title>1.1-beta.2</title>
+            <pubDate>Mon, 07 Dec 2026 11:06:40 +0800</pubDate>
+            <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/chunkithwang/foldergenie-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### 品牌更名与体验升级
+- **应用更名为 FlowFolder**：新安装包名称、窗口标题、引导页、设置项与 Finder 右键服务菜单统一更新为 FlowFolder；保留原有 Bundle ID、规则配置、整理历史与系统权限，老用户可直接平滑升级。
+- **画布选中驱动右侧检查器**：点选来源、分类规则、去向节点或列标题时，右侧检查器即时联动展示对应详情与快捷操作，同时保持全窗口文件拖放整理可用。
+- **状态延续与登录自启**：退出、重启或自动更新后自动恢复上次的监控状态；「设置 › 通用」新增「登录时启动 FlowFolder」开关并支持状态自动刷新，底层日志统一接入 `os.Logger`。
+- **稳定性与文案优化**：优化「留在原处」文案提示，并完善 FSEvent 监控资源清理逻辑。
+]]></description>
+            <enclosure url="https://github.com/chunkithwang/foldergenie-releases/releases/download/v1.1-beta.2/FlowFolder-1.1-beta.2.zip" length="7889785" type="application/octet-stream" sparkle:edSignature="KWGCCq8ULOuo/weclw2cWU/TC/yChY+ACIhq9TuRG56Pebu7k1gnFSnatWnOqNliMYwOztcBZu4mMy4Y9txgBA=="/>
+        </item>
         <item>
             <title>1.1-beta.1</title>
             <pubDate>Sun, 06 Dec 2026 18:19:22 +0800</pubDate>
