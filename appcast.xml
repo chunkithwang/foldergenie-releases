@@ -3,6 +3,26 @@
     <channel>
         <title>FlowFolder</title>
         <item>
+            <title>1.1-beta.5</title>
+            <pubDate>Tue, 08 Dec 2026 12:37:45 +0800</pubDate>
+            <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/chunkithwang/foldergenie-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.1-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## 新增与改进
+
+- **新增菜单栏图标与快捷菜单**
+  - 在 macOS 顶部菜单栏常驻 FlowFolder 矢量模板图标，自动适配浅色与深色菜单栏。
+  - 点击菜单栏图标可查看当前监控状态与待确认数量，并快捷执行「打开主窗口」「开始/停止监控」「整理文件」「整理现有文件」「撤销上次整理」「历史记录」「设置」和「退出」。
+- **关闭窗口后自动隐藏 Dock 图标**
+  - 关闭主窗口、历史记录与设置等全部常规窗口后，自动隐藏 Dock 栏图标并在菜单栏持续后台监控（浮动新文件卡片与重命名控制条不受影响）。
+  - 从菜单栏、Spotlight、访达重新打开应用，或打开任意窗口 / 触发权限引导时，自动恢复 Dock 图标并将窗口置前。
+]]></description>
+            <enclosure url="https://github.com/chunkithwang/foldergenie-releases/releases/download/v1.1-beta.5/FlowFolder-1.1-beta.5.zip" length="5398597" type="application/octet-stream" sparkle:edSignature="qitYxK8zgwa6R+vKjVvjS1JlC9146+YupJr9ia/U1zzI3z4WWZUPNCVjYk0HUILLxe8JB84VMBABdsfSU0sZAQ=="/>
+        </item>
+        <item>
             <title>1.1-beta.4</title>
             <pubDate>Tue, 08 Dec 2026 11:00:54 +0800</pubDate>
             <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
