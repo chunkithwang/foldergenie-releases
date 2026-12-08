@@ -3,6 +3,30 @@
     <channel>
         <title>FlowFolder</title>
         <item>
+            <title>1.1-beta.4</title>
+            <pubDate>Tue, 08 Dec 2026 11:00:54 +0800</pubDate>
+            <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/chunkithwang/foldergenie-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## 新增与改进
+
+- **更可靠的自动整理撤销与还原**
+  - 修复撤销整个文件夹或文件包（如 `.key` / `.app`）后被监控立刻二次移回的问题，统一 Unicode NFC/NFD 路径匹配并延长抑制窗口。
+  - 修复历史记录页确认弹窗与结果提示弹窗的 SwiftUI 叠挂冲突，切换中英文分类目录名时同步更新历史记录路径，避免无法撤销。
+  - 主窗口工具栏新增「历史记录」按钮（`⌘Y`），菜单栏「监控」新增「撤销上次整理」（`⌘⇧Z`）；收件箱「刚整理」支持直接撤销并修复打开/定位路径；自动整理浮动撤销胶囊停留延长至 6 秒并显示文件名。
+- **保护系统与软件隐藏文件，防止误移**
+  - 新增统一安全过滤器，自动拦截隐藏目录（如 `.git`、`.obsidian`、`.vscode`、`.Spotlight-V100` 等）内部文件、macOS `UF_HIDDEN` 隐藏文件/目录（如 `Icon\r`）、符号链接、Office 锁文件（`~$...`）、macOS 原子保存临时文件（`.sb-*`）及数据库运行期伴随文件（`-wal`/`-shm`/`-journal`），避免破坏软件数据。
+- **更清晰的首启与按需权限授权**
+  - 补充 macOS 原生「下载 / 桌面 / 文稿 / 外置磁盘」中文授权说明。
+  - 首次启动向导第一步新增「授予必要权限」，清晰区分核心必需与可选权限，支持一键申请或先跳过。
+  - 首次未授权时，在「开始监控」「整理现有文件」「来源分析」「整理/撤销遇权限拒绝」「启用 Finder 重命名控制条」时按需弹出清晰的权限引导页，支持直达系统设置、切回自动刷新与一键继续；设置 › 通用新增「系统权限」总览。
+]]></description>
+            <enclosure url="https://github.com/chunkithwang/foldergenie-releases/releases/download/v1.1-beta.4/FlowFolder-1.1-beta.4.zip" length="5370598" type="application/octet-stream" sparkle:edSignature="XKmkoby0Jy+y4QBtfHCe1onCsbU0R3mh0JhsdWHbTycI0d6uiyI8dsXD/KtFICFbeQrbuvtgXtZDzx7y2SYDAw=="/>
+        </item>
+        <item>
             <title>1.1-beta.3</title>
             <pubDate>Mon, 07 Dec 2026 11:28:54 +0800</pubDate>
             <link>https://github.com/chunkithwang/foldergenie-releases/releases</link>
